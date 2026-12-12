@@ -1,0 +1,63 @@
+SMK BUDI MANDIRI - ALUMNI & TRACER STUDY MANAGEMENT SYSTEM
+Versi 1.0.0  |  Waka Hubin - Reva Maturida Sihabuddin, S.Kom.
+==============================================================
+
+ISI FOLDER
+  index.html   Halaman utama aplikasi
+  css/         Tampilan (style.css)
+  js/          Program aplikasi; js/lib berisi pustaka grafik, Excel, dan PDF
+  assets/      Font Inter dan ikon (semua sudah lokal, tidak butuh internet)
+  BACA-SAYA.txt  Petunjuk ini
+
+Keempat bagian (index.html, css, js, assets) harus diunggah bersama
+dan tetap berada dalam satu folder. Jangan mengubah nama atau memindahkannya.
+
+CARA MENCOBA DI KOMPUTER
+  Klik dua kali index.html. Buka dengan Chrome atau Edge.
+
+CARA HOSTING (pilih salah satu)
+  1. Hosting biasa / cPanel / Hostinger / Niagahoster
+     Buka File Manager > public_html (atau folder subdomain), unggah
+     SELURUH ISI folder ini (index.html, css, js, assets), bukan folder induknya.
+     Aplikasi dibuka lewat alamat domain Anda.
+
+  2. Netlify (gratis)
+     Buka app.netlify.com/drop, lalu tarik (drag and drop) folder ini ke halaman itu.
+
+  3. Cloudflare Pages / Vercel / GitHub Pages (gratis)
+     Unggah seluruh isi folder ke repositori atau proyek, tanpa langkah build
+     (framework: None, folder output: / atau root).
+
+  Gunakan alamat HTTPS (semua layanan di atas sudah menyediakannya).
+
+PENTING - CARA PENYIMPANAN DATA
+  * Data alumni tersimpan di BROWSER perangkat yang dipakai (IndexedDB),
+    bukan di server hosting. Hosting hanya membuat aplikasi dapat dibuka
+    dari alamat web.
+  * Setiap perangkat/browser memiliki database sendiri. Data yang diisi
+    di laptop tidak otomatis muncul di HP atau komputer lain.
+  * Untuk memindahkan data: menu Pengaturan dan Backup > Backup Data,
+    lalu di perangkat lain pilih Restore dari Backup.
+  * Menghapus data/riwayat browser dapat menghapus database. Unduh Backup
+    secara rutin dan simpan di tempat aman (Google Drive, flash disk).
+  * Karena data tidak dikirim ke server, tidak ada data alumni yang
+    tersimpan di hosting. Aplikasi ini juga belum memiliki login/kata sandi:
+    siapa pun yang membuka alamatnya hanya melihat database di browser-nya
+    sendiri. Jika data perlu dipakai bersama beberapa orang, diperlukan
+    database server (misalnya Supabase); lapisan penyimpanan aplikasi
+    (js/store.js) sudah disiapkan untuk itu.
+
+SETELAH HOSTING
+  1. Buka aplikasi, lalu Pengaturan dan Backup > isi nama sekolah, alamat,
+     Kepala Sekolah, Waka Hubin, dan logo (dipakai di laporan resmi).
+  2. Hapus data contoh dengan tombol "Hapus Seluruh Data Demo".
+  3. Mulai isi data alumni, atau gunakan Import Excel/CSV
+     (template tersedia di jendela Import).
+
+MEMPERBARUI APLIKASI
+  Timpa seluruh isi folder di hosting dengan versi baru. Data di browser
+  tidak ikut terhapus. Bila tampilan belum berubah, tekan Ctrl+F5.
+
+KEBUTUHAN
+  Chrome, Edge, atau Firefox versi terbaru. Tidak memerlukan PHP,
+  database, atau instalasi apa pun di server.
